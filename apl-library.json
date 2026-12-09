@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_awesome_pages_plugin",
-  "package": "mkdocs-awesome-pages-plugin",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_awesome_pages_plugin — مكتبة mkdocs_awesome_pages_plugin للغة APL للغة APL",
-  "description": "مكتبة mkdocs_awesome_pages_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_awesome_pages_plugin.",
-  "entry": "mkdocs_awesome_pages_plugin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-awesome-pages-plugin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_awesome_pages_plugin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_awesome_pages_plugin"
+ "name": "mkdocs_awesome_pages_plugin",
+ "package": "mkdocs-awesome-pages-plugin",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_awesome_pages_plugin للغة APL",
+ "description": "مكتبة mkdocs_awesome_pages_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_awesome_pages_plugin.",
+ "entry": "mkdocs_awesome_pages_plugin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-awesome-pages-plugin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_awesome_pages_plugin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_awesome_pages_plugin"
 }
